@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "id": "breakfast", "name": "Desayunos" },
+    { "id": "seafood", "name": "Mariscos y platos" },
+    { "id": "specialties", "name": "Especialidades" },
+    { "id": "snacks", "name": "Botanas" },
+    { "id": "extras", "name": "Extras" },
+    { "id": "desserts", "name": "Postres" },
+    { "id": "kids", "name": "Menú infantil" },
+    { "id": "beer", "name": "Cervezas" },
+    { "id": "cocktails", "name": "Cocteles" },
+    { "id": "drinks", "name": "Bebidas sin alcohol" }
+  ]
+}

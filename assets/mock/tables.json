@@ -1,0 +1,20 @@
+{
+  "tables": [
+    { "id": 1, "status": "occupied", "server": "Ana" },
+    { "id": 2, "status": "preparing", "server": "Luis" },
+    { "id": 3, "status": "free" },
+    { "id": 4, "status": "ready", "server": "Ana" },
+    { "id": 5, "status": "billRequested", "server": "Luis" },
+    { "id": 6, "status": "free" },
+    { "id": 7, "status": "occupied", "server": "Ana" },
+    { "id": 8, "status": "free" },
+    { "id": 9, "status": "free" },
+    { "id": 10, "status": "occupied", "server": "Luis" },
+    { "id": 11, "status": "free" },
+    { "id": 12, "status": "free" },
+    { "id": 13, "status": "billRequested", "server": "Ana" },
+    { "id": 14, "status": "occupied", "server": "Luis" },
+    { "id": 15, "status": "free" },
+    { "id": 16, "status": "occupied", "server": "Ana" }
+  ]
+}

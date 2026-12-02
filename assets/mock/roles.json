@@ -1,0 +1,9 @@
+{
+  "roles": [
+    { "id": "waiter", "name": "Mesero", "description": "Toma y envía pedidos", "isActive": true },
+    { "id": "admin", "name": "Administrador", "description": "Panel administrativo", "isActive": true },
+    { "id": "inventory", "name": "Inventario", "description": "Consulta y conteo", "isActive": true },
+    { "id": "chef", "name": "Chef", "description": "Comandas de cocina", "isActive": true },
+    { "id": "bartender", "name": "Bartender", "description": "Comandas de barra", "isActive": true }
+  ]
+}
